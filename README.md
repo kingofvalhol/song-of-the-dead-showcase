@@ -1,6 +1,6 @@
 # Song of the Dead
 
-A third-person action game in Unity 6 and C#, set in the Norse realm of the dead. The first mission is playable. Ten are planned.
+A third-person action game in Unity 6 and C#, set in the Norse realm of the dead. Ten missions are planned.
 
 This page shows what has been built and how four hard problems were solved, with pictures and measurements. The source code is private because the game is headed for commercial release.
 
