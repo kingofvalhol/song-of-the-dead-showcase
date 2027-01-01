@@ -53,6 +53,8 @@ Nine new tests hold it. All nine fail on the old build.
 
 ![Twelve frames of the same key presses, before and after](images/feet-before-after.jpg)
 
+The before pictures here and in the next section are the current game with only that fix taken out. In all of them the shield follows a newer rule that keeps it clear of the arm and the ground; that rule is not in the playable build yet.
+
 ### 2. Fighters standing inside each other
 
 Shields and arms passed through opponents at close range. The obvious fix was to enlarge each character's collision shape. That was ruled out, because attacks are measured to that shape, so every enemy would have become easier to hit.
