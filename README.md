@@ -53,7 +53,7 @@ Nine new tests hold it. All nine fail on the old build.
 
 ![Twelve frames of the same key presses, before and after](images/feet-before-after.jpg)
 
-The before pictures here and in the next section are the current game with only that fix taken out. In all of them the shield follows a newer rule that keeps it clear of the arm and the ground; that rule is not in the playable build yet.
+The before pictures here and in the next section are the current game with only that fix taken out. In all of them the shield follows a newer rule that keeps it clear of his arm, his legs and the ground.
 
 ### 2. Fighters standing inside each other
 
