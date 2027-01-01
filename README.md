@@ -4,9 +4,9 @@ A third-person action game in Unity 6 and C#, set in the Norse realm of the dead
 
 This page shows what has been built and how four hard problems were solved, with pictures and measurements. The source code is private because the game is headed for commercial release.
 
-[![Watch the film: Hallvard holds his shield against the Shore Warden's cleaver](images/film.jpg)](https://youtu.be/JFiDD_-Y0l4)
+[![Watch the trailer: Hallvard holds his shield against the Shore Warden's cleaver](images/film.jpg)](https://youtu.be/JFiDD_-Y0l4)
 
-**[Watch the film on YouTube](https://youtu.be/JFiDD_-Y0l4)** (51 seconds). Its fights were staged in the game, using moves from a library of 187 sword and shield animations that is not in the playable build yet.
+**[Watch the trailer on YouTube](https://youtu.be/JFiDD_-Y0l4)** (51 seconds). Its fights were staged in the game, using moves from a library of 187 sword and shield animations that is not in the playable build yet.
 
 ## At a glance
 
